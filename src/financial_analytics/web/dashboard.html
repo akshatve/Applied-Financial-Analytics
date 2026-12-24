@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applied Financial Analytics Using Data Science</title>
+<meta name="description" content="Financial ratios and linear regression trends from company annual statements.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+/* {{ styles }} */
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    <strong>Applied Financial Analytics</strong>
+    <span>Using Data Science</span>
+  </div>
+  <nav class="page-tabs" aria-label="Pages">
+    <button class="page-tab active" data-page="companies">Companies</button>
+    <button class="page-tab" data-page="upload">Analyse your own data</button>
+  </nav>
+</header>
+
+<main>
+  <section class="page active" id="page-companies">
+    <nav class="company-tabs" id="company-tabs" aria-label="Companies"></nav>
+    <div id="company-dashboard"></div>
+  </section>
+
+  <section class="page" id="page-upload">
+    <div class="upload-intro">
+      <h1>Analyse your own data</h1>
+      <p>Choose a company's annual income statement, balance sheet and cash flow CSVs. The same ratios
+        and regressions run in your browser, and the files never leave your computer.</p>
+    </div>
+    <form class="upload-form" id="upload-form">
+      <label>Company name<input id="upload-name" type="text" maxlength="40" placeholder="e.g. Costco"></label>
+      <label>Income statement<input id="upload-income" type="file" accept=".csv" required></label>
+      <label>Balance sheet<input id="upload-balance" type="file" accept=".csv" required></label>
+      <label>Cash flow<input id="upload-cashflow" type="file" accept=".csv" required></label>
+      <button class="button" type="submit">Run analysis</button>
+    </form>
+    <p class="upload-error" id="upload-error" role="alert"></p>
+    <div id="upload-dashboard"></div>
+  </section>
+</main>
+
+<footer>
+  Forecasts are straight-line extrapolations of annual data, not predictions or investment advice.
+</footer>
+
+<script>
+const COMPANIES = /* {{ data }} */ [];
+/* {{ scripts }} */
+</script>
+</body>
+</html>
