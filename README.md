@@ -10,9 +10,9 @@ ratios, regression trends and forecasts. It started as my Applied Financial Anal
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-### [▶ Open the live dashboard](https://vermakshat.com/Applied-Financial-Analytics/)
+### [▶ Open the live dashboard](https://akshatve.github.io/Applied-Financial-Analytics/)
 
-[![Dashboard showing Apple's key figures, revenue forecast and margins](docs/images/dashboard.png)](https://vermakshat.com/Applied-Financial-Analytics/)
+[![Dashboard showing Apple's key figures, revenue forecast and margins](docs/images/dashboard.png)](https://akshatve.github.io/Applied-Financial-Analytics/)
 
 ## What it does
 
